@@ -128,8 +128,6 @@ Planned dashboard elements:
 
 ## 6. Approaches & Decisions Made
 
-This section documents the reasoning behind important project decisions.
-
 **1. Dataset Selection**
 
 Selected the LendingClub dataset containing 9,578 records and 14 original attributes. This smaller dataset provides a manageable foundation for learning the complete analytics workflow, from Excel preparation to SQL and Power BI.
