@@ -6,7 +6,7 @@ An end-to-end data analytics project focused on exploring loan portfolio data, u
 
 Credit Risk & Loan Portfolio Analytics is a data analytics project built to examine lending data and understand the factors associated with loan repayment outcomes.
 
-The project uses the LendingClub Loan Data dataset from Kaggle to analyse borrower information, financial indicators, loan purposes, credit scores, and repayment status.
+The project uses the LendingClub Loan Data dataset to analyse borrower information, financial indicators, loan purposes, credit scores, and repayment status.
 
 The objective is to transform raw loan data into meaningful insights that can help understand portfolio performance, borrower risk segments, and lending patterns.
 
@@ -127,6 +127,8 @@ Planned dashboard elements:
 - Loan Portfolio Insights
 
 ## 6. Approaches & Decisions Made
+
+This section documents the reasoning behind important project decisions.
 
 **1. Dataset Selection**
 
