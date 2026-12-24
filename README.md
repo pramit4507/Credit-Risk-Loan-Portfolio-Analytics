@@ -201,7 +201,7 @@ Credit-Risk-Loan-Portfolio-Analytics/
 - [x] Data cleaning documentation
 - [x] MySQL database creation
 - [x] MySQL table creation
-- [ ] Successful CSV data import and validation
+- [x] Successful CSV data import and validation
 - [ ] SQL exploratory analysis
 - [ ] Business analysis queries
 - [ ] Power BI dashboard development
