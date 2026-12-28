@@ -211,3 +211,35 @@ SELECT
 FROM loan_data_cleaned_mysql
 GROUP BY purpose
 ORDER BY not_fully_paid_loans DESC;
+
+-- Business Query 10: Overall Loan Portfolio Summary
+
+SELECT
+    COUNT(*) AS total_loans,
+    SUM(CASE
+        WHEN repayment_status = 'Fully Paid' THEN 1
+        ELSE 0
+    END) AS fully_paid_loans,
+    SUM(CASE
+        WHEN repayment_status = 'Not Fully Paid' THEN 1
+        ELSE 0
+    END) AS not_fully_paid_loans,
+    ROUND(
+        SUM(CASE
+            WHEN repayment_status = 'Fully Paid' THEN 1
+            ELSE 0
+        END) * 100.0 / COUNT(*),
+        2
+    ) AS fully_paid_percentage,
+    ROUND(
+        SUM(CASE
+            WHEN repayment_status = 'Not Fully Paid' THEN 1
+            ELSE 0
+        END) * 100.0 / COUNT(*),
+        2
+    ) AS not_fully_paid_percentage,
+    ROUND(AVG(annual_income), 2) AS avg_annual_income,
+    ROUND(AVG(fico), 2) AS avg_fico_score,
+    ROUND(AVG(`int.rate`) * 100, 2) AS avg_interest_rate,
+    ROUND(AVG(installment), 2) AS avg_installment
+FROM loan_data_cleaned_mysql;
